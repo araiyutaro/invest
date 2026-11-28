@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Investment Report - 2026-11-29</title>
+  
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Helvetica Neue', Arial, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+      background: #0f0f1a;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 2rem;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    h1 {
+      font-size: 1.8rem;
+      color: #fff;
+      border-bottom: 2px solid #3b82f6;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      color: #60a5fa;
+      margin-top: 2rem;
+      margin-bottom: 0.8rem;
+      border-left: 4px solid #3b82f6;
+      padding-left: 0.8rem;
+    }
+    h3 {
+      font-size: 1.15rem;
+      color: #93c5fd;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    h4 {
+      font-size: 1rem;
+      color: #a5b4fc;
+      margin-top: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+    p { margin-bottom: 0.8rem; }
+    ul { list-style: none; padding-left: 0; margin-bottom: 1rem; }
+    li {
+      padding: 0.5rem 0.8rem;
+      margin-bottom: 0.3rem;
+      background: #1e1e2e;
+      border-radius: 6px;
+      border-left: 3px solid #3b82f6;
+    }
+    strong { color: #fbbf24; }
+    hr {
+      border: none;
+      border-top: 1px solid #333;
+      margin: 2rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      background: #1e1e2e;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    tr:first-child td {
+      background: #2a2a3e;
+      font-weight: bold;
+      color: #93c5fd;
+    }
+    td {
+      padding: 0.6rem 1rem;
+      border-bottom: 1px solid #333;
+      text-align: left;
+    }
+    .timestamp {
+      color: #888;
+      font-size: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+    .agent-card {
+      background: #1e1e2e;
+      border-radius: 8px;
+      padding: 1.2rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid #6366f1;
+    }
+    .agent-card h4 { color: #a5b4fc; margin-top: 0; }
+    .discussion-card {
+      background: #1a1a28;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 0.8rem;
+      border-left: 4px solid #f59e0b;
+    }
+    .discussion-card h4 { color: #fbbf24; margin-top: 0; }
+    .ticker-pill {
+      display: inline-block;
+      background: #2a2a3e;
+      color: #c4b5fd;
+      font-size: 0.8rem;
+      padding: 0.15rem 0.5rem;
+      margin-right: 0.4rem;
+      margin-bottom: 0.3rem;
+      border-radius: 999px;
+      border: 1px solid #3f3f5a;
+    }
+    .news-meta {
+      color: #888;
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+    .digest-crossref-chip {
+      display: inline-block;
+      background: #2a2a3e;
+      color: #c4b5fd;
+      font-size: 0.8rem;
+      padding: 0.15rem 0.5rem;
+      margin-right: 0.4rem;
+      margin-bottom: 0.3rem;
+      border-radius: 999px;
+      border: 1px solid #a78bfa;
+    }
+    .digest-crossref-row {
+      margin-bottom: 0.5rem;
+    }
+    .news-card a {
+      color: #93c5fd;
+    }
+    .news-card a:visited {
+      color: #c4b5fd;
+    }
+    .news-card a:hover {
+      color: #bfdbfe;
+    }
+    @media (max-width: 768px) {
+      body { padding: 1rem; }
+      .container { max-width: 100%; }
+      table { display: block; overflow-x: auto; white-space: nowrap; }
+      h1 { font-size: 1.4rem; }
+      .report-links a, summary { min-height: 44px; display: inline-flex; align-items: center; }
+    }
+  </style>
+
+</head>
+<body>
+  <div class="container">
+    <h1>Daily Investment Report - 2026-11-29</h1>
+    <p class="timestamp">Generated: 2026/11/29 7:13:48</p>
+    <hr>
+    <h2>市場概況</h2>
+    <div class="agent-card">
+      <p><strong>トレンド:</strong> <span style="color:#f59e0b">混合</span></p>
+      <p>結論から述べると、11/27の全面高（S&amp;P500 +1.60%、NASDAQ +2.31%、日経平均 +2.11%の58,711円）は、エヌビディア材料を起点としたショートカバー主導のリリーフ・ラリーであり、トレンド転換とは判断しません。上昇を主導したXLKは当日+2.80%でも50日線を12.2%、200日線を6.7%下回り、出来高も平常の0.65倍と薄く、VIXも23.81と11/20の35.89からは低下したものの20を上回る高ボラティリティ体制が続いています。来週はフアンCEOの議会証言とGTC、植田日銀総裁の会見、米11月雇用統計（12/4）が重なり、リスクマネージャーは半導体の再急落30%・円の急伸25%・VIXの30再突破20%と見積もっています。本日のスコアで強気（平均7以上）に届いた銘柄はなく、上昇トレンドが確認できるシェニエール・エナジー（LNG、平均6.8）と東京海上HD（8766.T、平均6.6）を押し目で分割して買う中立上位の候補とし、キオクシア（285A.T）、サイバーセキュリティクラウド（4493.T）、Red Cat（RCAT）、フェリシモ（3396.T）、比亜迪（1211.HK）は弱気です。イベント通過までは新規の買いを通常の半分以下に抑え、1銘柄3%以内・現金厚めを徹底することをチームの結論とします。</p>
+      <ul><li>S&amp;P 500: <span style="color:#10b981">+1.6%</span></li>
+<li>NASDAQ: <span style="color:#10b981">+2.31%</span></li>
+<li>Dow Jones: <span style="color:#10b981">+1.18%</span></li>
+<li>Nikkei 225: <span style="color:#10b981">+2.11%</span></li>
+<li>VIX: <span style="color:#ef4444">-11.16%</span></li></ul>
+    </div>
+    <hr>
+    <h2>セクターパフォーマンス</h2>
+    <div class="chart-container">
+      <svg viewBox="0 0 400 352" width="100%" role="img" aria-label="セクターパフォーマンス">
+    <line x1="270" y1="0" x2="270" y2="352" stroke="#333" stroke-width="1"/>
+    
+      <text x="132" y="16" font-size="13" fill="#e0e0e0" text-anchor="end">Technology</text>
+      <rect x="270" y="0" width="126" height="24" fill="#10b981" rx="2"/>
+      <text x="400" y="16" font-size="13" fill="#e0e0e0" text-anchor="start">+2.80%</text>
+    
+      <text x="132" y="48" font-size="13" fill="#e0e0e0" text-anchor="end">Consumer Discretionary</text>
+      <rect x="270" y="32" width="95.03305891432981" height="24" fill="#10b981" rx="2"/>
+      <text x="369.0330589143298" y="48" font-size="13" fill="#e0e0e0" text-anchor="start">+2.11%</text>
+    
+      <text x="132" y="80" font-size="13" fill="#e0e0e0" text-anchor="end">Communication Services</text>
+      <rect x="270" y="64" width="89.71912786210446" height="24" fill="#10b981" rx="2"/>
+      <text x="363.7191278621045" y="80" font-size="13" fill="#e0e0e0" text-anchor="start">+1.99%</text>
+    
+      <text x="132" y="112" font-size="13" fill="#e0e0e0" text-anchor="end">Materials</text>
+      <rect x="270" y="96" width="82.64124003087214" height="24" fill="#10b981" rx="2"/>
+      <text x="356.64124003087215" y="112" font-size="13" fill="#e0e0e0" text-anchor="start">+1.84%</text>
+    
+      <text x="132" y="144" font-size="13" fill="#e0e0e0" text-anchor="end">Industrials</text>
+      <rect x="270" y="128" width="72.11242603550296" height="24" fill="#10b981" rx="2"/>
+      <text x="346.11242603550295" y="144" font-size="13" fill="#e0e0e0" text-anchor="start">+1.60%</text>
+    
+      <text x="132" y="176" font-size="13" fill="#e0e0e0" text-anchor="end">Energy</text>
+      <rect x="270" y="160" width="56.92384872652432" height="24" fill="#10b981" rx="2"/>
+      <text x="330.92384872652434" y="176" font-size="13" fill="#e0e0e0" text-anchor="start">+1.26%</text>
+    
+      <text x="132" y="208" font-size="13" fill="#e0e0e0" text-anchor="end">Financials</text>
+      <rect x="270" y="192" width="51.785953177257525" height="24" fill="#10b981" rx="2"/>
+      <text x="325.7859531772575" y="208" font-size="13" fill="#e0e0e0" text-anchor="start">+1.15%</text>
+    
+      <text x="132" y="240" font-size="13" fill="#e0e0e0" text-anchor="end">Real Estate</text>
+      <rect x="270" y="224" width="28.741600205814255" height="24" fill="#10b981" rx="2"/>
+      <text x="302.7416002058143" y="240" font-size="13" fill="#e0e0e0" text-anchor="start">+0.64%</text>
+    
+      <text x="132" y="272" font-size="13" fill="#e0e0e0" text-anchor="end">Consumer Staples</text>
+      <rect x="270" y="256" width="18.535412914844358" height="24" fill="#10b981" rx="2"/>
+      <text x="292.53541291484436" y="272" font-size="13" fill="#e0e0e0" text-anchor="start">+0.41%</text>
+    
+      <text x="132" y="304" font-size="13" fill="#e0e0e0" text-anchor="end">Healthcare</text>
+      <rect x="270" y="288" width="12.745825829688707" height="24" fill="#10b981" rx="2"/>
+      <text x="286.7458258296887" y="304" font-size="13" fill="#e0e0e0" text-anchor="start">+0.28%</text>
+    
+      <text x="132" y="336" font-size="13" fill="#e0e0e0" text-anchor="end">Utilities</text>
+      <rect x="270" y="320" width="12.388397221507592" height="24" fill="#10b981" rx="2"/>
+      <text x="286.3883972215076" y="336" font-size="13" fill="#e0e0e0" text-anchor="start">+0.28%</text>
+    
+  </svg>
+    </div>
+    <hr>
+    <h2>VIX推移</h2>
+    <div class="chart-container">
+      <svg viewBox="0 0 600 200" width="100%" role="img" aria-label="VIX推移">
+    
+    <line x1="10" y1="139.3106737752612" x2="560" y2="139.3106737752612"
+          stroke="#6b7280" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="564" y="143.3106737752612" font-size="13" fill="#6b7280">20</text>
+  
+    
+    <line x1="10" y1="57.93202132578355" x2="560" y2="57.93202132578355"
+          stroke="#6b7280" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="564" y="61.93202132578355" font-size="13" fill="#6b7280">30</text>
+  
+    <polyline points="10,162.09669025241647 36.19047619047619,144.03063499646103 62.38095238095238,129.9521318479205 88.57142857142857,132.5562462428244 114.76190476190476,166.89803198867534 140.95238095238093,72.7429335881091 167.14285714285714,93.41311876071457 193.33333333333331,139.96170237398715 219.52380952380952,143.7051284579711 245.7142857142857,159.7367174026896 271.90476190476187,149.88989238499482 298.09523809523813,145.0071856554231 324.2857142857143,115.62948715420289 350.4761904761905,94.87793698828455 376.66666666666663,102.2020126043883 402.8571428571429,70.62708676181313 429.04761904761904,10 455.23809523809524,85.43799902413869 481.4285714285714,87.55384585043466 507.61904761904765,71.84776344420608 533.8095238095237,83.97319631831486 560,108.30541153809914" fill="none" stroke="#3b82f6" stroke-width="2"/>
+    <circle cx="10" cy="162.09669025241647" r="3" fill="#3b82f6"/><circle cx="36.19047619047619" cy="144.03063499646103" r="3" fill="#3b82f6"/><circle cx="62.38095238095238" cy="129.9521318479205" r="3" fill="#3b82f6"/><circle cx="88.57142857142857" cy="132.5562462428244" r="3" fill="#3b82f6"/><circle cx="114.76190476190476" cy="166.89803198867534" r="3" fill="#3b82f6"/><circle cx="140.95238095238093" cy="72.7429335881091" r="3" fill="#3b82f6"/><circle cx="167.14285714285714" cy="93.41311876071457" r="3" fill="#3b82f6"/><circle cx="193.33333333333331" cy="139.96170237398715" r="3" fill="#3b82f6"/><circle cx="219.52380952380952" cy="143.7051284579711" r="3" fill="#3b82f6"/><circle cx="245.7142857142857" cy="159.7367174026896" r="3" fill="#3b82f6"/><circle cx="271.90476190476187" cy="149.88989238499482" r="3" fill="#3b82f6"/><circle cx="298.09523809523813" cy="145.0071856554231" r="3" fill="#3b82f6"/><circle cx="324.2857142857143" cy="115.62948715420289" r="3" fill="#3b82f6"/><circle cx="350.4761904761905" cy="94.87793698828455" r="3" fill="#3b82f6"/><circle cx="376.66666666666663" cy="102.2020126043883" r="3" fill="#3b82f6"/><circle cx="402.8571428571429" cy="70.62708676181313" r="3" fill="#3b82f6"/><circle cx="429.04761904761904" cy="10" r="3" fill="#3b82f6"/><circle cx="455.23809523809524" cy="85.43799902413869" r="3" fill="#3b82f6"/><circle cx="481.4285714285714" cy="87.55384585043466" r="3" fill="#3b82f6"/><circle cx="507.61904761904765" cy="71.84776344420608" r="3" fill="#3b82f6"/><circle cx="533.8095238095237" cy="83.97319631831486" r="3" fill="#3b82f6"/><circle cx="560" cy="108.30541153809914" r="3" fill="#3b82f6"/>
+    <text x="10" y="196" font-size="13" fill="#888">2026-10-29</text>
+    <text x="560" y="196" font-size="13" fill="#888" text-anchor="end">2026-11-27</text>
+  </svg>
+    </div>
+    <hr>
+    <h2>セクター推奨ランキング</h2>
+    <table>
+      <tr>
+        <td>ランク</td>
+        <td>セクター</td>
+        <td>理由</td>
+        <td>見通し</td>
+      </tr>
+      <tr>
+      <td>1</td>
+      <td><strong>エネルギー（米国産LNG）</strong></td>
+      <td>イランへの制裁・海上封鎖でリアルが1ドル=300万リアル近くまで暴落し、イエメン沖の船舶事案も起きるなど中東の供給不安が長期化している。ロシア・ウクライナ戦争に伴う欧州のエネルギー安全保障需要も強い。シェニエール・エナジー（LNG）は長期契約による安定したFCFが強みで、50日線比+5.7%・200日線比+15.2%の上昇トレンドにあり、5人全員が6点以上をつけた。</td>
+      <td style="color:#10b981;font-weight:bold;">強気</td>
+    </tr>
+<tr>
+      <td>2</td>
+      <td><strong>日本の金融（損保）</strong></td>
+      <td>日銀の正常化路線で運用利回りが改善し、海外比率の高い損保は円安の円換算益も受ける。東京海上HD（8766.T）は200日線比+19.4%の上昇トレンドでRSI57と過熱感も小さい。ただし52週高値606円まで-1.9%と高値圏で、植田会見後の円高には注意が要る。</td>
+      <td style="color:#10b981;font-weight:bold;">強気</td>
+    </tr>
+<tr>
+      <td>3</td>
+      <td><strong>ヘルスケア（ディフェンシブのヘッジ先）</strong></td>
+      <td>XLVは200日線比+14.1%・50日線比+3.7%の上昇トレンドでRSI54と過熱感が小さい。VIXが20を上回る間のヘッジ先として、マクロ・テクニカル・リスクマネージャーがXLU（レンジ）より優先すると一致した。</td>
+      <td style="color:#f59e0b;font-weight:bold;">中立</td>
+    </tr>
+<tr>
+      <td>4</td>
+      <td><strong>一般消費財</strong></td>
+      <td>XLYは50日線・200日線の上でRSI57の上昇トレンドを保ち、11/27も+2.11%と上位だった。ただし米雇用統計が悪化すれば消費関連は調整しやすく、追随買いは控えたい。</td>
+      <td style="color:#f59e0b;font-weight:bold;">中立</td>
+    </tr>
+<tr>
+      <td>5</td>
+      <td><strong>日本の素材・食品（TOPIX除外対策の還元強化中型株）</strong></td>
+      <td>TOPIX見直しに伴う増配・還元強化は中型株の自力での再評価を促す構造テーマで、住友精化（4008.T、利回り5%前後・推定PBR0.6倍台）やエスフーズ（2292.T、14期連続増配計画）が該当する。ただし両銘柄とも200日線を下回る下降トレンドで、ファンダメンタルズ以外の4人は時期尚早とみる。</td>
+      <td style="color:#f59e0b;font-weight:bold;">中立</td>
+    </tr>
+<tr>
+      <td>6</td>
+      <td><strong>海運（タンカー）</strong></td>
+      <td>中東の緊張がタンカー運賃に地政学プレミアムを乗せる一方、INSWは200日線比+14.3%でも50日線比-4.8%の転換点にあり、出来高も平常の0.34倍と薄い。停戦や事案の収束による運賃反落に注意。</td>
+      <td style="color:#f59e0b;font-weight:bold;">中立</td>
+    </tr>
+<tr>
+      <td>7</td>
+      <td><strong>公益</strong></td>
+      <td>XLUは50日線を上回るが200日線比-1.4%のレンジで、金利上昇に弱い。守りの分散先としてはヘルスケアに劣後する。</td>
+      <td style="color:#f59e0b;font-weight:bold;">中立</td>
+    </tr>
+<tr>
+      <td>8</td>
+      <td><strong>テクノロジー・半導体</strong></td>
+      <td>11/27の反発を主導したが、XLKは全移動平均線を下回り出来高も薄い自律反発にとどまる。ASMLは対中装置規制（MATCH Act）懸念で1カ月に約19.6%下落し、来週のフアン証言が分岐点になる。キオクシア（285A.T）は200日線比-44.9%で弱気。イベント通過とXLKの200日線回復を確認するまで追いかけない。</td>
+      <td style="color:#ef4444;font-weight:bold;">弱気</td>
+    </tr>
+<tr>
+      <td>9</td>
+      <td><strong>小型グロース（サイバーセキュリティ・ドローン）</strong></td>
+      <td>AIの悪用によるサイバー攻撃の高度化やドローン戦の常態化という需要テーマは強いが、VIXが20を上回る間は小型グロースに資金が戻りにくい。4493.T（50日線比-30.2%）とRCAT（52週高値比-89%）は下降トレンドで弱気、3692.Tも出来高が薄く中立にとどまる。</td>
+      <td style="color:#ef4444;font-weight:bold;">弱気</td>
+    </tr>
+<tr>
+      <td>10</td>
+      <td><strong>住宅・不動産</strong></td>
+      <td>東京23区の中古マンション価格が5カ月連続で下落し、財政拡張による長期金利上昇の圧力も続く。住宅需要への逆風が強く、5人とも回避で一致した。</td>
+      <td style="color:#ef4444;font-weight:bold;">弱気</td>
+    </tr>
+    </table>
+    <hr>
+    <h2>注目銘柄スコアリングマトリクス</h2>
+    <p style="color: #888; font-size: 0.9rem; margin-bottom: 1rem;">各エージェントが10段階評価した結果です。平均7以上=強気、4〜6.9=中立、4未満=弱気。</p>
+    <table>
+      <tr>
+        <td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;">銘柄</td>
+        <td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;font-size:0.8rem;">ファンダメンタルズアナリスト</td><td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;font-size:0.8rem;">テンバガーハンター</td><td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;font-size:0.8rem;">マクロエコノミスト</td><td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;font-size:0.8rem;">テクニカルストラテジスト</td><td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;font-size:0.8rem;">リスクマネージャー</td>
+        <td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;">平均</td>
+        <td style="background:#2a2a3e;font-weight:bold;color:#93c5fd;text-align:center;">判定</td>
+      </tr>
+      <tr>
+      <td><strong>LNG</strong><br><span style="font-size:0.8rem;color:#888;">シェニエール・エナジー（Cheniere Energy）。米国産LNG輸出の最大手で、長期契約による安定したFCFと、中東の供給不安・欧州のエネルギー安全保障需要という追い風を併せ持つ。当日データでは株価305.04ドル、50日線比+5.7%・200日線比+15.2%の上昇トレンドでRSI57と過熱感は限定的で、5人全員が6点以上をつけた本日の最上位銘柄。強気の閾値7には僅かに届かず、出来高0.61倍と買いの厚みが乏しい点、地政学プレミアムが剥落するリスクを踏まえ、300ドル前後の押し目で分割買い、288ドル（50日線）割れで損切りを目安とする。</span></td>
+      <td style="text-align:center;color:#60a5fa"><strong>7</strong><br><span style="font-size:0.75rem;color:#888;">長期契約による安定FCFが強み。50日線+5.7%、200日線+15.2%、RSI57と過熱感は限定的</span></td><td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">200日線比+15.2%の上昇トレンドでRSI57と過熱なし。大型で10倍は望みにくい</span></td><td style="text-align:center;color:#10b981"><strong>8</strong><br><span style="font-size:0.75rem;color:#888;">中東の供給不安と欧州の安保需要が追い風。長期契約で収益が安定し、50日線+5.7%・200日線+15.2%の上昇基調</span></td><td style="text-align:center;color:#60a5fa"><strong>7</strong><br><span style="font-size:0.75rem;color:#888;">50日線+5.7%・200日線+15.2%の上昇トレンド、RSI57。出来高0.61倍のため300ドル前後の押し目狙い、288ドル割れで損切り</span></td><td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">50日線比+5.7%、200日線比+15.2%で上昇基調。地政学プレミアム剥落に備え分割買いに限定</span></td>
+      <td style="text-align:center;"><strong style="color:#60a5fa">6.8</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>8766.T</strong><br><span style="font-size:0.8rem;color:#888;">東京海上ホールディングス。日銀の正常化による運用利回りの改善と、海外事業比率の高さから円安の円換算益を受ける大型損保。株価594.4円、50日線比+6.4%・200日線比+19.4%の上昇トレンドでRSI57。マクロとテクニカルは8点と高評価だが、52週高値606円まで-1.9%と織り込みが進んでいる点をファンダメンタルズが、円高リスクをリスクマネージャーが指摘し、平均は6.6の中立上位となった。606円の上抜けか585円前後への押しで分割買い、558円（50日線）割れで損切りを目安とする。植田会見後に円高へ振れた場合は押し目を待つ。</span></td>
+      <td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">大型損保で還元強化と金利安定が支え。52週高値まで-1.9%、200日線+19.4%と織り込みが進む</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">200日線比+19.4%、52週高値まで-1.9%と堅調だが、超大型でテンバガー対象外</span></td><td style="text-align:center;color:#10b981"><strong>8</strong><br><span style="font-size:0.75rem;color:#888;">日銀正常化で運用利回りが改善し、円安も円換算益に寄与。200日線+19.4%の上昇基調でRSI57と過熱感も限定的</span></td><td style="text-align:center;color:#10b981"><strong>8</strong><br><span style="font-size:0.75rem;color:#888;">50日線+6.4%・200日線+19.4%、RSI57で52週高値606円まで-1.9%。上抜けか585円押しで買い、558円割れで損切り</span></td><td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">200日線比+19.4%の上昇トレンドでRSI57。52週高値まで-1.9%と高値圏、円高リスクで分割買い</span></td>
+      <td style="text-align:center;"><strong style="color:#60a5fa">6.6</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>INSW</strong><br><span style="font-size:0.8rem;color:#888;">インターナショナル・シーウェイズ（International Seaways）。イラン封鎖やイエメン沖の船舶事案などでタンカー運賃に地政学プレミアムが乗り、純現金に近い財務と高い還元利回りも魅力。一方で株価102.56ドルは200日線比+14.3%ながら50日線比-4.8%の転換点にあり、出来高0.34倍と方向感に欠ける。市況の循環性と停戦時の運賃反落リスクから中立とし、50日線107.8ドルの回復を確認するまで新規買いは待つ。</span></td>
+      <td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">タンカー市況の追い風と還元は魅力だが市況の循環性が大きい。200日線+14.3%も50日線-4.8%</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">200日線比+14.3%だが50日線比-4.8%、出来高比0.34。海運市況株で構造成長は限定的</span></td><td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">中東緊張でタンカー運賃に追い風。200日線+14.3%だが50日線-4.8%で出来高も薄く、停戦時の反落に注意</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">200日線+14.3%も50日線107.8ドルを-4.8%下回る転換点。RSI49、出来高0.34倍で方向感待ち</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">200日線比+14.3%だが50日線比-4.8%の転換点。薄商い（短縮取引）で方向感なく、運賃反落に注意</span></td>
+      <td style="text-align:center;"><strong style="color:#f59e0b">5.4</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>3692.T</strong><br><span style="font-size:0.8rem;color:#888;">FFRIセキュリティ。独自のふるまい検知エンジン『yarai』を持つ国産エンドポイントセキュリティ企業で、経済安全保障を背景とした官公庁・防衛向け需要と、フェリシモの最大166万件漏えいに象徴されるサイバー被害の拡大が追い風。テンバガーハンターは黒字・無借金・200日線上の維持を理由に7点と最も強気だが、株価7,000円は50日線7,593円を-7.8%下回り、当日+4.9%の反発も出来高0.31倍と薄い。事業の質は認めつつ成長期待の織り込みと薄商いから、他の4人は4〜5点の中立にとどまった。50日線の出来高を伴う回復が買いの条件。</span></td>
+      <td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">セキュリティ需要で事業の質は高いが成長期待の織り込みが大きい。高値-35%、50日線-7.8%で中立</span></td><td style="text-align:center;color:#60a5fa"><strong>7</strong><br><span style="font-size:0.75rem;color:#888;">200日線比+7.1%で国産防御需要が追い風。50日線比-7.8%、出来高比0.31で分割買い</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">経済安保・サイバー需要は強いが、VIX20超では高成長小型株に資金が戻りにくい。50日線-7.8%で出来高0.31倍</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">+4.9%反発も出来高0.31倍の薄商い。200日線6535円の上だが50日線7593円が上値抵抗、RSI50</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">50日線比-7.8%、52週高値比-35%。当日+4.9%も出来高比0.31で反発の信頼性が低い</span></td>
+      <td style="text-align:center;"><strong style="color:#f59e0b">5</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>6902.T</strong><br><span style="font-size:0.8rem;color:#888;">デンソー。PBR0.9倍・増配基調と報じられた自動車部品の大手。株価1,936.5円は20日線・50日線を回復しRSI55と改善しているが、200日線1,943円が目前の抵抗で、出来高0.61倍と上抜けの力はまだ弱い。円安は追い風だが植田会見後の円高巻き戻しと世界の自動車需要が懸念材料。大型株で成長の加速材料に乏しく中立とし、出来高を伴う200日線の上抜けを確認するまで待つ。1,884円（50日線）割れは警戒。</span></td>
+      <td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">大型自動車部品で財務は堅固だが業績の上振れ材料に乏しい。200日線-0.3%のレンジで中立</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">200日線比-0.3%のレンジ、高値から-15.8%。大型部品株で成長の加速材料に乏しい</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">円安は追い風だが植田会見後の円高と世界の自動車需要が懸念。200日線-0.3%のレンジで方向感に欠ける</span></td><td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">20日線・50日線を回復しRSI55。200日線1943円が目前の抵抗で、出来高増の上抜けを確認。1884円割れは警戒</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">50日線比+2.8%も200日線比-0.3%の転換点。ドル円の円高巻き戻しが輸出採算の重し</span></td>
+      <td style="text-align:center;"><strong style="color:#f59e0b">5</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>4008.T</strong><br><span style="font-size:0.8rem;color:#888;">住友精化。高吸水性樹脂と半導体向け高純度ガスを手がける中型化学メーカーで、TOPIX除外対策とみられる大幅増配により配当利回りは5%前後、推定PBRは0.6〜0.7倍台。ファンダメンタルズは安全マージンの大きさから7点と強気だが、株価1,312円は50日線比-8.7%・200日線比-2.5%の下降トレンドでRSI40.5と反転は未確認。半導体サイクルとの連動や、SAP事業の価格競争による配当性向上昇（バリュートラップ）のリスクも指摘され、他の4人は4〜5点となった。200日線1,346円の回復を打診買いの条件とするのがチームの落としどころ。</span></td>
+      <td style="text-align:center;color:#60a5fa"><strong>7</strong><br><span style="font-size:0.75rem;color:#888;">配当利回り5%前後・PBR0.6倍台(推定)で安全マージン大。RSI40.5、50日線-8.7%の下降基調で押し目分割向き</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">50日線比-8.7%・200日線比-2.5%の下降トレンド。再評価余地はあっても10倍級の成長性は乏しい</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">TOPIX見直し・還元テーマは追い風だが、50日線-8.7%の下降トレンドで半導体サイクルとの連動も残る</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">50日線-8.7%・200日線-2.5%、RSI40.5。出来高1.27倍で+2.2%反発も、1346円回復までは打診買い止まり</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">増配でも50日線比-8.7%、200日線比-2.5%の下降トレンド。RSI40.5で反転未確認、200日線回復まで待つ</span></td>
+      <td style="text-align:center;"><strong style="color:#f59e0b">4.8</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>2292.T</strong><br><span style="font-size:0.8rem;color:#888;">エスフーズ（S FOODS）。14期連続増配を計画する食肉卸・加工の大手で、内需ディフェンシブとして高VIX局面の下値を支えうる。マクロは円高に振れたときのヘッジ役として評価する。一方、株価2,706円は200日線比-4.2%で50日線もわずかに下回り、全面高の11/27に-1.0%と逆行安、出来高0.73倍と買いが薄い。営業利益率2〜3%の薄利体質で、ドル円159円台の輸入コスト高も重い。中立とし、52週安値2,553円割れには警戒する。</span></td>
+      <td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">14期連続増配計画、PBR0.9倍前後(推定)の内需株。薄利と円安コストが重く、200日線-4.2%で上値は鈍い</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">2706円で50日線・200日線割れ、出来高比0.73。食肉の成熟事業でテンバガー性は低い</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">円高局面のヘッジ役として評価。ただしドル円159円台は輸入コストに重く、200日線-4.2%で上値も鈍い</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">50日線2713円付近でRSI47、200日線2824円を-4.2%下回る。出来高0.73倍で上放れの力は乏しい</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">200日線比-4.2%、50日線も小幅割れ。出来高比0.73と買いが薄く、52週安値2553円割れを警戒</span></td>
+      <td style="text-align:center;"><strong style="color:#f59e0b">4.6</strong></td>
+      <td style="text-align:center;"><span style="color:#f59e0b;font-weight:bold;">中立</span></td>
+    </tr>
+<tr>
+      <td><strong>1211.HK</strong><br><span style="font-size:0.8rem;color:#888;">比亜迪（BYD、香港上場）。高級SUV「Ti7」がジャガー・ランドローバーの意匠権を侵害したとして、オランダの裁判所がEUでの販売差し止めの仮処分を命じた。追加関税に続く知的財産リスクで欧州戦略が割り引かれ、国内の価格競争による利益率の圧迫も続く。株価59香港ドルは200日線比-32.8%、52週高値比-47.9%の下降トレンド。RSI29.3の売られ過ぎで悪材料はかなり織り込まれており、追撃売りは不利という指摘もあるが、出来高2.33倍を伴う下落基調で底打ちは未確認のため弱気。56.9香港ドル（52週安値）割れは下落再開のサイン。</span></td>
+      <td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">中国BYD。価格競争で利益率圧迫。高値-47.9%、RSI29.3と織り込みは進むが200日線-32.8%</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">RSI29.3の売られ過ぎだが200日線比-32.8%、出来高比2.33を伴う下落基調で底打ち未確認</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">悪材料はかなり織り込みRSI29。ただし200日線-32.8%、出来高2.33倍の下降トレンドで底打ち確認待ち</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">200日線-32.8%の下降トレンド。RSI29と出来高2.33倍の反発で追撃売りは不利だが、56.9割れは下落再開</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">EUで意匠権仮処分。200日線比-32.8%、出来高比2.33。RSI29の反発余地より下落基調を重視</span></td>
+      <td style="text-align:center;"><strong style="color:#ef4444">3.8</strong></td>
+      <td style="text-align:center;"><span style="color:#ef4444;font-weight:bold;">弱気</span></td>
+    </tr>
+<tr>
+      <td><strong>3396.T</strong><br><span style="font-size:0.8rem;color:#888;">フェリシモ。不正アクセスにより最大166万件余りのメールアドレスなどが漏えいしたおそれを公表した通販事業者。調査・顧客対応費用、会員離れ、行政対応のリスクがあり、流動性の低い小型株のため続報で被害範囲が広がれば下げが加速しやすい。株価835円は50日線・200日線を下回る下降基調で、52週安値820円まであと1.8%。続報が出るまで新規購入は避け、820円割れをテクニカル上の監視ラインとする。</span></td>
+      <td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">通販の収益力が弱く低PBRでもトラップ懸念。50日線・200日線割れで再評価材料に乏しい</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">最大166万件の漏えいが懸念。50日線・200日線割れの下降トレンドで反転材料なし</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">内需の小型株で円安の輸入コスト増が重荷。50日線-1.2%・200日線-2.5%の下降基調でマクロ上の材料も乏しい</span></td><td style="text-align:center;color:#f59e0b"><strong>4</strong><br><span style="font-size:0.75rem;color:#888;">50日線-1.2%・200日線-2.5%、RSI45、出来高0.60倍で弱含み。52週安値820円割れが監視ライン</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">最大166万件超の情報漏えいおそれ。両移動平均線割れで52週安値820円に接近、続報を警戒</span></td>
+      <td style="text-align:center;"><strong style="color:#ef4444">3.6</strong></td>
+      <td style="text-align:center;"><span style="color:#ef4444;font-weight:bold;">弱気</span></td>
+    </tr>
+<tr>
+      <td><strong>285A.T</strong><br><span style="font-size:0.8rem;color:#888;">キオクシアホールディングス。11/27は+8.9%・出来高2.36倍と大きく反発し、テンバガーハンターは52週高値比-76.7%からのリバウンドの弾性を評価して6点の条件付き強気とした。しかし株価8,450円は50日線比-36.9%・200日線比-44.9%の下降トレンドにあり、20日線9,216円が戻り売り帯。メモリのピーク利益で低PERに見える罠、フアン証言での設備投資減速の示唆や対中規制の強化、円高による業績の目減りという3つの下落トリガーを、ファンダメンタルズ・マクロ・テクニカル・リスクマネージャーが重く見た。新規購入は見送り、保有者は反発局面での比率縮小を検討する。</span></td>
+      <td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">メモリのピーク利益で低PERに見える罠を警戒。高値-76.7%、200日線-44.9%で当日反発も下降基調</span></td><td style="text-align:center;color:#60a5fa"><strong>6</strong><br><span style="font-size:0.75rem;color:#888;">+8.9%・出来高比2.36で反発。高値-76.7%の下降トレンドのため条件付き強気、少額分割で</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">11/27の+8.9%はショートカバーとみる。50日線-36.9%・200日線-44.9%の下降トレンドで新規買いは見送り</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">出来高2.36倍で+8.9%も50日線-36.9%・200日線-44.9%。20日線9216円が戻り売り帯、RSI40</span></td><td style="text-align:center;color:#ef4444"><strong>2</strong><br><span style="font-size:0.75rem;color:#888;">50日線比-36.9%、200日線比-44.9%。+8.9%反発は材料依存で、反落と円高に脆弱。戻り売り</span></td>
+      <td style="text-align:center;"><strong style="color:#ef4444">3.4</strong></td>
+      <td style="text-align:center;"><span style="color:#ef4444;font-weight:bold;">弱気</span></td>
+    </tr>
+<tr>
+      <td><strong>4493.T</strong><br><span style="font-size:0.8rem;color:#888;">サイバーセキュリティクラウド。クラウドWAF『攻撃遮断くん』とAWS WAF自動運用『WafCharm』のサブスク型モデルで、Web経由の漏えい事案の頻発は需要面の追い風。ただし株価1,770円は50日線比-30.2%・200日線比-8.9%、52週高値比-57.7%の下降トレンドで、出来高0.13倍とフェリシモ漏えいの報道にもほとんど反応していない。テンバガーハンターも価格面の根拠の弱さを認めて5点の中立に下げ、プラットフォーマーによるWAF機能の標準化リスクや業績の裏付け不足（バリュートラップ）も指摘された。底打ちを確認するまでエントリーは見送る。</span></td>
+      <td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">高値-57.7%でも業績面の裏付けを欠きバリュートラップを警戒。50日線-30.2%の下降基調</span></td><td style="text-align:center;color:#f59e0b"><strong>5</strong><br><span style="font-size:0.75rem;color:#888;">需要は追い風だが50日線比-30.2%、出来高比0.13。底打ち確認まで中立</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">サイバー需要は追い風でも小型グロースに逆風。50日線-30.2%・52週高値-57.7%の下降トレンドで出来高も細い</span></td><td style="text-align:center;color:#ef4444"><strong>2</strong><br><span style="font-size:0.75rem;color:#888;">50日線-30.2%・200日線-8.9%の下降トレンド、RSI36。出来高0.13倍で底打ち未確認、エントリー不可</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">50日線比-30.2%、200日線比-8.9%、52週高値比-57.7%。出来高比0.13で材料に反応薄</span></td>
+      <td style="text-align:center;"><strong style="color:#ef4444">3.2</strong></td>
+      <td style="text-align:center;"><span style="color:#ef4444;font-weight:bold;">弱気</span></td>
+    </tr>
+<tr>
+      <td><strong>RCAT</strong><br><span style="font-size:0.8rem;color:#888;">Red Cat Holdings。傘下のTeal Dronesが米陸軍の短距離偵察（SRR）プログラムで小型偵察ドローンを受注しており、ドローン戦の常態化や中国製ドローン排除の流れでTAMは大きい。しかし当日データでは株価1.88ドル、52週高値比-89%、200日線比-80%の下降トレンドで、RSI25.7の売られ過ぎでも反転は未確認。赤字で資金調達による希薄化と最低株価基準のリスクがあり、推奨者のテンバガーハンター自身もRound 1の時価総額推定（$1B前後）を撤回して確信度を下げた。本日最低スコアで、新規購入は推奨しない。</span></td>
+      <td style="text-align:center;color:#ef4444"><strong>2</strong><br><span style="font-size:0.75rem;color:#888;">赤字と希薄化リスクが大きい。株価1.88ドル、52週高値-89%、200日線-80%でRSI25.7でも買えない</span></td><td style="text-align:center;color:#ef4444"><strong>3</strong><br><span style="font-size:0.75rem;color:#888;">ドローンTAMは大きいが高値から-89%、200日線比-80%。RSI25.7でも反転未確認で確信度を下げる</span></td><td style="text-align:center;color:#ef4444"><strong>2</strong><br><span style="font-size:0.75rem;color:#888;">赤字の小型株で停戦リスクもある。200日線-80.1%・52週高値-89.2%で、RSI26でも反転は未確認</span></td><td style="text-align:center;color:#ef4444"><strong>2</strong><br><span style="font-size:0.75rem;color:#888;">52週高値-89%、200日線-80%。RSI26で+6.8%反発も出来高0.64倍、安値1.725ドル割れリスク大</span></td><td style="text-align:center;color:#ef4444"><strong>1</strong><br><span style="font-size:0.75rem;color:#888;">株価1.88ドル、52週高値比-89%、200日線比-80%。希薄化と最低株価基準のリスクで強く警戒</span></td>
+      <td style="text-align:center;"><strong style="color:#ef4444">2</strong></td>
+      <td style="text-align:center;"><span style="color:#ef4444;font-weight:bold;">弱気</span></td>
+    </tr>
+    </table>
+    <hr>
+    <h2>ウォッチリスト 買いタイミング判定</h2>
+    <p style="color: #888; font-size: 0.9rem;">現在ウォッチリスト銘柄はありません</p>
+    <hr>
+    <h2>WebSearch リサーチ結果</h2>
+    <p style="color: #888; font-size: 0.9rem; margin-bottom: 1rem;">注目銘柄に関する最新の定性情報をWebリサーチした結果です。</p>
+    <div class="agent-card" style="border-left-color: #10b981;">
+      <h4>1211.HK</h4>
+      <p>海外販売の急拡大がQ3の増益回復を支え、欧州生産拠点の確保も進める。一方、中国需要の低迷、市場予想未達、在庫増と手元資金減、Ti7のEU販売差し止め、証券会社の目標株価引き下げが重荷で、慎重な見方が妥当。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>輸出が大幅に伸びて国内販売の落ち込みを補い、Q3は前年同期比で増益に転じた。海外事業は国内より採算が良いと報じられている（利益率の比較は上半期ベース）</li><li>10月の販売は前年を上回り、純電動乗用車が好調。海外出荷も大きく伸び、年間の海外販売目標を引き上げたと報じられている</li><li>仏ハンバッハ工場の買収についてIneos Automotiveと独占交渉中。EUの域内調達ルールを見据えた欧州生産能力の確保につながる可能性がある（期限は未定）</li><li>Ti7差し止めはEU域内が対象で、英国での請求は認められず英国発売は影響を受けない。当面の直接的な事業影響は小さいとの見方がある</li><li>目標株価を引き下げたDaiwaとBofAはいずれも買い推奨を維持している</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>Q3決算は増益ながら利益・売上とも市場予想に届かず、1-9月累計の利益は前年を下回った</li><li>中国の国内需要が弱く、価格競争も続く。Daiwaは季節需要の弱さを理由に販売見通しと利益予想を引き下げた</li><li>海外事業拡大に伴い在庫と売掛債権が急増し手元資金は大きく減少。資金繰りは支払手形など取引先側への依存が高まり、在庫評価損などの減損も増えている</li><li>ハーグの裁判所がTi7はランドローバー・ディフェンダーの登録意匠を侵害すると判断し、EUでの販売・生産などを禁じる仮処分を命令。BYDは控訴方針だが控訴中も効力は続き、JLRはロッテルダムでも別件訴訟を進めている</li><li>研究開発費の減少が利益を下支えした一面があり、為替差損も発生。外貨収益の拡大に伴い為替リスクが高まる</li><li>各国の追加関税や中国製EVへの政治的警戒が、海外展開の中期的な制約要因</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>BYD Ti7 banned from the EU for copying the Land Rover Defender&#39;s design (Electrek, 2026-11-23)</strong>: ハーグの裁判所がTi7のEU販売・生産等を仮処分で禁止。BYDは控訴方針、英国発売は影響なし。</li><li><strong>BYD Q3 2026 earnings: inventory and exports (GoodCarBadCar)</strong>: 輸出拡大の裏で在庫・売掛債権が急増し手元資金は減少。減損増加や為替差損もリスク。</li><li><strong>BYD Faces Dutch Sales Injunction, Dual Target Cuts and a French Plant Decision (ad-hoc-news)</strong>: DaiwaとBofAが目標株価を下げ買いは維持。中国需要の弱さが懸念、仏工場買収は独占交渉中。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>2292.T</h4>
+      <p>2027年2月期中間は増収と営業・経常増益で本業は堅調。一方、経常利益は市場予想を下回り、純利益は前年の一時益の反動で減益。米国新工場の立ち上げとコスト上昇対応が下期の焦点。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>2027年2月期中間は売上高が中間期の過去最高を更新し、国産牛の販売が順調</li><li>中間期は営業利益23.8%増、経常利益24.2%増と本業の収益が改善</li><li>第1四半期は主力の製造・卸売に加え小売・外食も増益で、垂直統合モデルが機能</li><li>米国オーロラビーフ新工場が2026年7月に稼働を開始し、生産量を段階的に増やす方針</li><li>2027年2月期の年間配当予想は110円で前期104円から増配（第1四半期時点の情報）</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>中間経常利益50億円はIFISコンセンサス57.6億円を12.8%下回った</li><li>中間純利益は前年の固定資産売却益などの反動で22.5%減。通期も減益計画</li><li>前期利益は一時的な利益の寄与が大きく、持続的な収益力は見かけより低いとの第三者指摘（2026年4月）</li><li>米国新工場の立ち上げとコスト上昇への対応が下期の課題。原材料・エネルギー高も継続リスク</li><li>第1四半期は在庫と短期借入金が増加し、現金と自己資本比率が低下</li><li>食肉相場や飼料穀物の天候要因、通商・関税ルール変更、海外調達の地政学リスク、食品安全リスクがある</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>2027年2月期連結中間決算、経常損益5,021百万円。IFISコンセンサスを下回る水準（株予報Pro、2026/10/14）</strong>: 中間経常利益は5,021百万円で、コンセンサス5,756百万円を12.8%下回った。</li><li><strong>エスフーズ、売上高が過去最高 国産牛の販売が好調 26年8月中間決算（神戸新聞）</strong>: 中間売上高が過去最高を更新し、国産牛の販売が順調に推移（会員限定記事の公開部分）。</li><li><strong>エスフーズ2027年2月期第1四半期決算を分析（株式投資検証ブログ、2026/9/1）</strong>: 本業の増益と米国新工場に注目。在庫・借入増と現金減、投資の回収確認が課題と指摘。</li><li><strong>We Think That There Are Issues Underlying S Foods&#39; Earnings（Simply Wall St、2026/4/21）</strong>: 前期の法定利益は一時項目の寄与が大きく、繰り返されにくいため利益の質に注意と指摘。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>285A.T</h4>
+      <p>AI向け需要は強く、27年分の生産能力は完売、長期契約も拡大中。一方、会社見通しは市場予想に届かず、27年のNAND値下がり予測、中国クラウド勢の発注削減、信用買いの積み上がりが重荷。直近の反発は材料先行で、底打ち確認はまだ。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>AIデータセンター向け需要が非常に強く、エージェント型AIやKVキャッシュ用途の拡大で大容量QLC SSDの追い風が見込まれる</li><li>会社は2027暦年分の生産能力が完売と説明。2028年は生産量の過半を大口顧客との複数年契約で確保する見通しで、2029年以降の協議も開始</li><li>大容量のLC9シリーズSSDの量産を開始し、四日市第7棟と北上第2棟で増産、北上第3棟も建設中（2029年稼働予定）</li><li>上場後初の現金配当を決定し、子会社からの大型配当受領により株主還元拡充への期待が出ている（グループ内の資金移動で連結業績への影響はない）</li><li>米子会社がNVIDIAとの協業を発表し、AI演算向けにフラッシュメモリーを活用する取り組みが材料視された。AI向け超高IOPS SSDも開発中</li><li>TOPIXの浮動株比率の段階的引き上げに伴う指数連動の買い需要が観測されている</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>10〜12月期の会社見通しは前四半期からほぼ横ばいで市場予想に届かず、為替想定の円高方向への見直しも逆風。決算発表後に株価は急落</li><li>TrendForceはNAND契約価格が2027年前半から下落に向かうと予測し、下落開始時期の見方を前倒し。中国クラウド事業者の企業向けSSD発注削減が主因</li><li>2027年は各社の投資と工程微細化で供給が増える見通しで、需給緩和により利益がピークアウトする懸念。低PERは割安の根拠になりにくいとの指摘</li><li>PC向けNAND需要は2027年にかけて減少する見通しで、低価格帯スマートフォン需要も鈍化</li><li>信用買い残が積み上がり個人投資家の含み損も大きく、制度信用の返済期限が来る12月下旬にかけて追加の売り圧力となる恐れ</li><li>メモリーサイクルのピークアウト、借入に依存するデータセンター投資、中国勢との競争への警戒がくすぶる</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>Kioxia&#39;s SSD revenues explode（Blocks &amp; Files、2026-11-02）</strong>: AI需要で好調、2027年分は完売で長期契約も拡大。次四半期は横ばい見通しで、PC需要減と為替が逆風。</li><li><strong>キオクシア株、6月高値から8割暴落でも信用買い増加。底打ちは2月決算か（CRYPTO TIMES、2026-11-27）</strong>: 見通し未達、NAND市況悪化、信用買い増が下落要因。底打ち判断は2027年2月の決算以降との見方。</li><li><strong>鎧俠 2026年4〜9月期連結決算（TechNews、2026-11-02）</strong>: 経営陣は2028年まで力強い成長を見込む一方、10〜12月期見通しは市場予想を下回った。初の配当も実施。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>3396.T</h4>
+      <p>11/28に不正アクセスを公表。メールアドレス最大約166万件や旧サービスの個人情報が漏えいのおそれ。調査は継続中で業績影響は未言及。定期便の顧客減も課題で、中間の利益上方修正は為替差益が主因。続報を要警戒。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>不正アクセス確認後に関連システムのネットワークを遮断し、外部専門機関と調査中。11/28に個人情報保護委員会へ報告した</li><li>公式発表では二次被害は未確認。現行サイトへの不正アクセスは確認されず、2018年5月以降はカード情報非保持で現行のカード情報は影響なしとしている</li><li>2027年2月期中間は経常利益・純利益を上方修正し、経常利益は前年同期比で増益に転じた（10/1公表の修正）</li><li>会社は定期便事業の抜本的強化と次世代事業の創造を成長の柱に掲げ、累進配当または安定配当を方針としている（4月説明会）</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>11/23〜24に第三者の不正アクセスを受け、メール配信対象者のメールアドレス最大約166万件が漏えいしたおそれ。件数は今後変わる可能性がある</li><li>2005〜2008年の旧サービス利用者は氏名・住所・電話番号・生年月日や期限切れカード情報（一部は非暗号化）、協力会社・従業員情報も対象のおそれ</li><li>調査は継続中で、公式発表に業績影響の言及はない。対応費用、信用低下、会員離れ、行政対応が今後のリスク</li><li>中間の経常利益上方修正は主に為替差益によるもので、売上高予想は下方修正。通期は為替や事業環境の不透明感から据え置きで減益計画</li><li>2026年2月期は定期便事業の延べ顧客数と購入頻度が減少して減収となり、顧客基盤の立て直しが課題</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>フェリシモ公式お知らせ（不正アクセスによる個人情報漏えいのおそれ、2026/11/28）</strong>: 11/23〜24に不正アクセス。メール最大約166万件や旧サービス情報が対象。二次被害は未確認で調査継続。</li><li><strong>通販「フェリシモ」アドレスなど最大166万件余 漏えいのおそれ（NHK、2026/11/28）</strong>: メール配信先となっていた最大166万件余りのメールアドレスなどが外部漏えいしたおそれと報道。</li><li><strong>フェリシモの中間業績予想修正（株探、2026/10/1）</strong>: 為替差益などで中間の経常利益を上方修正、売上高は下方修正。通期予想は不透明感から据え置き。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>3692.T</h4>
+      <p>安全保障関連案件と国産セキュリティ需要が追い風で、NEC等との協業も進む。一方、中間期はKプログラムの低採算案件と人件費増で減益。通期予想は据え置きとみられ、下期の挽回と高い成長期待の織り込みが焦点。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>経済安全保障重要技術育成プログラム（Kプログラム）案件の増加でナショナルセキュリティ・サービスが伸び、中間期は増収を確保（2026年11月の報道）</li><li>2026年9月にCCWと24時間365日監視のSOCサービス「相防サイバー SOC for FFRI yarai」を提供開始。EDR監視やインシデント対応支援への展開も予定</li><li>2026年8月にNEC、NECネッツエスアイ、デジタルアーツと国産技術を基盤とするサプライチェーン向けセキュリティ支援サービスを共同開発し、販路拡大の余地</li><li>国内で不正アクセスやランサムウェア被害の公表が相次ぎ、重要インフラ向け統一基準の施行や能動的サイバー防御関連法制も需要面の追い風と解説されている（同社への定量的影響は未確認）</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>2027年3月期中間決算は営業・経常・純利益がいずれも前年同期比で大幅減益となり、発表翌日の株価は続落</li><li>Kプログラム内で利益率を押し下げる案件が増えたことに加え、人員増・採用強化によるコスト増が利益を圧迫</li><li>通期経常予想に対する中間期の進捗率は3割弱にとどまる。官公庁案件は下期に偏りやすく、下期の売上計上への依存が大きい</li><li>会社計画ではセキュリティ製品事業はほぼ横ばいで、成長はナショナルセキュリティ関連への依存が大きい（個人ブログの整理に基づく）</li><li>高い成長期待が株価に織り込まれ、テーマ株として関連銘柄の物色動向に左右されやすく急落リスクがある</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>ＦＦＲＩは続落、４～９月期純利益３０％減（株探）</strong>: 上期は増収もKプログラムの低採算案件と人件費・採用コスト増で減益。決算が売り材料視された。</li><li><strong>FFRIとCCW、24時間365日体制のSOCサービスを提供（クラウド Watch、2026/9/2）</strong>: FFRI yaraiを活用した監視サービスを開始。今後はEDR監視やインシデント対応支援も展開予定。</li><li><strong>NECなど4社、国産技術基盤のサプライチェーンセキュリティ支援（クラウド Watch、2026/8/27）</strong>: NEC、NECネッツエスアイ、デジタルアーツ、FFRIが共同開発したワンストップ型サービスを順次販売。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>4008.T</h4>
+      <p>機能マテリアルの伸長と新中計のDOE導入は好材料。一方、主力の吸水性樹脂は中東情勢による販売減と固定費増で中間減益、通期も減益予想を据え置き。在庫増と賠償金支払いで営業CFはマイナスとなり、7〜9月期の利益急減と合わせ回復確認が必要。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>機能マテリアルは中間期に増収増益。パーソナルケアや電池材料向け水溶性ポリマーの販売が拡大した</li><li>11月公表の中期経営計画2030でDOE4.5%以上・配当性向30%以上を配当基準とし、期間中の平均配当性向は50〜60%を想定。安定配当を掲げる</li><li>吸水性樹脂は南アジア・中東アフリカなど成長市場の開拓を進め、2029年稼働想定の年産7万トン次期増設を検討（2027年度中の意思決定を目指す）</li><li>エレクトロニクスガスや半導体洗浄剤向けスルフォランの能力増強、医薬・化粧品向け高付加価値品の拡販で機能マテリアルの利益構成比引き上げを狙う</li><li>2026年度に自己株式の取得・消却を実施し、資本効率改善と株主還元の姿勢を示している</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>中間期は営業・経常減益で、特に7〜9月期の経常利益は大きく落ち込んだ。上期は為替差損も拡大。通期の営業・経常減益予想は据え置き</li><li>主力の吸水性樹脂は中東情勢悪化に伴うサプライチェーン混乱などで販売数量が減少し、シンガポール新設備の固定費増も重なり減益</li><li>棚卸資産の増加と損害賠償金（前期の過剰請求関連とみられる）の支払いで中間期の営業CFはマイナス、短期借入金が増加した</li><li>ナフサ価格や為替の変動、中東情勢で業績が予想から乖離するリスク。成熟市場の出生数低下や東南アジアでの中国輸入品との競争も課題</li><li>前中計では半導体の生産調整や電池材料の需要変化への対応遅れで、機能マテリアルが目標を大幅未達。新計画の実行力は未検証</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>2027年3月期 第2四半期（中間期）決算短信（住友精化、2026/11/11）</strong>: 吸水性樹脂は数量減と固定費増で減益、機能マテリアルは増益。通期予想と配当予想は据え置き。営業CFはマイナス。</li><li><strong>中期経営計画2030（2026〜2030年度）の策定に関するお知らせ（2026/11/11）</strong>: 吸水性樹脂の次期増設と機能マテリアルの拡大を柱に、DOE4.5%以上の配当方針とROE10%目標を掲げた。</li><li><strong>住友精化 2027年3月期第1四半期決算解説（個人ブログ、2026年8月発表分）</strong>: 円安と価格転嫁で増収増益だが、シンガポール増設の固定費増で通期は営業減益予想。中東情勢をリスクに挙げる。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>4493.T</h4>
+      <p>攻撃被害の多発で引き合いは急増し、AI向け新サービスも展開する。一方、11月に自社開発環境の情報漏えいのおそれを公表し、通期予想も下方修正。信用面の打撃と調査の続報が当面の最大の焦点で、慎重な見方が妥当。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>2026年9月以降の国内サイバー攻撃被害の多発を受け、同社への引き合いが急増していると決算開示で説明（検索結果経由で確認）</li><li>ストック型収益モデルで、増えた需要は11月以降に順次売上へ積み上がる見込み</li><li>「Security for AI」を新領域に掲げ、AI MONBANやAI/LLMアプリ脆弱性診断を開始。AI MONBANは問い合わせ・商談が増加（2Q説明会）</li><li>金融業界向けの政府AI対応策を背景に、金融機関からCloudFastenerの相談があり一部導入事例もある（2Q説明会）</li><li>「攻撃遮断くん」の新プランで受注率と解約率の改善を狙う（2Q説明会）</li><li>漏えい事案では認証情報の無効化、端末隔離、外部機関のフォレンジック調査、個人情報保護委員会への報告を実施。11/12時点でサービス影響や二次被害は未確認</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>2026年11月12日、流出した従業員のGitHub認証情報による不審アクセスで、顧客の企業名・氏名・メールや通信関連情報の漏えいのおそれを公表し、株価は後場に急落</li><li>セキュリティ会社自身の事案であり、信用低下による受注・解約への影響が懸念される（影響度は推測）</li><li>漏えいの対象範囲・件数や流出原因は調査中で、ログの制約により全期間の状況は未確認。今回の検索では続報は見つからず</li><li>11月13日に通期予想を下方修正。期初の大幅な組織変更による営業活動の遅れと、価格改定計画の一部見直しが理由</li><li>急増した引き合いの当期業績への寄与は限定的とされる</li><li>漏えい事案の影響は修正予想に織り込んだとするが、調査の進展次第で重要な影響が生じる可能性は残る</li><li>AI活用の通信費、人員増、M&amp;A検討の外部委託費で営業費用が増加。AI関連市場は流動的で先行きの予測が難しいと会社が認識</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第一報）</strong>: GitHub認証情報の流出で不審アクセス。顧客情報漏えいのおそれがあり、範囲は調査中。二次被害は未確認。</li><li><strong>サイバーセキュリティクラウド－後場急落 開発環境において情報漏えいのおそれがあることが判明（トレーダーズ・ウェブ）</strong>: 11/12に漏えいのおそれを公表し株価が後場急落。原因・経路と影響範囲を調査中。</li><li><strong>サイバーセキュリティクラウド 2026年12月期第2四半期決算説明（ログミーFinance）</strong>: 増収増益で、AI向けセキュリティ新サービスや価格・プラン見直しを説明。営業費用は増加。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>6902.T</h4>
+      <p>中間決算は増収減益。半導体メモリーや金属などの部材高と中国の販売不振が重荷。原価低減と円安が下支えし、通期予想は据え置き、自社株買い・消却など還元姿勢は積極的。部材高の価格転嫁と中国需要が焦点。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>電動化・安全製品の装着拡大が寄与し、中間期は増収</li><li>部品の原価低減、工場の稼働率改善、円安が利益を下支えし、日本事業は増益</li><li>通期の営業利益予想を据え置き、年間配当は増配の計画を維持</li><li>中間決算発表と併せて自社株買い枠を設定し、大規模な自己株式消却（11月30日予定）も公表</li><li>多様化する自動車需要への対応力維持のため、日本特殊陶業へのプラグ・排気センサー事業の売却を中止</li><li>中国の内需の弱さに備え、製造拠点を統合して耐性を高める方針</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>半導体メモリー、アルミ、銅、樹脂などの部材高騰が大きな減益要因で、7〜9月期の営業利益は市場予想を下回ったと報じられた</li><li>中国の内需低迷と日系メーカーの生産減でアジア地域が大幅減益</li><li>賃上げなどの人への投資や開発投資の負担が利益を圧迫</li><li>欧州は部材費、生産減、品質費用の発生で営業損失に転落</li><li>10月以降の部材費などは顧客等と協議中で、価格転嫁が不十分なら通期予想の下振れリスク</li><li>会社の通期予想は前期比で営業減益の見通し</li><li>トヨタグループ向けの依存度が高く、為替変動の影響も受けやすい</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>デンソーの4〜9月純利益9％減（日本経済新聞）</strong>: メモリーなど部材高と中国販売不振で減益。原価低減や円安では補えず。自社株買いと自己株消却を公表。</li><li><strong>Denso 7-9月期決算の報道（The Edge Malaysia、2026年10月29日）</strong>: 営業利益は市場予想未達。CFOはメモリーとアルミの高騰が主因と説明。通期予想は据え置き。</li><li><strong>デンソー決算、増収でも営業利益2割減（個人ブログ kabu.tagu-blog.com）</strong>: 部材高や賃上げが重荷で欧州は営業損失。部材費の協議中分は通期予想に未反映と整理。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>8766.T</h4>
+      <p>11月の中間決算は国内と北米が牽引し、通期の修正純利益予想を上方修正、自社株買いも拡大して好感された。一方、欧米の保険料率軟化、自動車保険の支払単価上昇、一部海外地域の不振、販売代理店タマホームの不正請求問題には注意が必要。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>11月19日の中間決算で通期の修正純利益予想を上方修正。想定を下回る自然災害損失、好調な運用、米金利の高さが背景と報じられた</li><li>自社株買いの上限を拡大して発表。年間計画の残り分に、株高による未取得分とバークシャーへの第三者割当への対応分を上乗せした</li><li>国内損保・国内生保が増益。国際事業も北米のスペシャルティ損保や従業員福利厚生分野を中心に伸長した</li><li>政策保有株式を2029年度末までにゼロにする方針で、資本効率改善と株主還元の原資につながる</li><li>バークシャー傘下ナショナル・インデムニティの出資を受け、再保険やM&amp;Aを含む戦略提携を開始（2026年3月）</li><li>経済価値ベースの資本健全性指標が改善し、財務余力を確保している</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>経営陣は欧米の保険市場の軟化が続き、料率と引受採算の重荷になると見ている（財物や金融関連保険などで顕著）</li><li>国内自動車保険は支払単価の上昇が想定を超え、同種目の利益見通しが引き下げられたと報じられた</li><li>欧州・中東・アフリカは中東紛争関連などの損失、アジア太平洋は豪州のグリーンシル関連の準備金積み増しで減益と報じられた</li><li>上方修正は修正純利益が対象でIFRS純利益の目標は据え置き。配当予想も変更されていない</li><li>販売代理店タマホーム社員による火災保険の不正請求が発覚し、東京海上日動は新規販売の取りやめを検討と報道（11月13日時点）</li><li>巨大地震や風水害などの大規模自然災害は引き続き主要リスク。今回の災害損失見通しの引き下げも今後の発生状況次第で変動し得る</li><li>2023年以降、保険料調整行為や情報漏えいを巡る行政処分・指導を受けており、法令順守体制の改善継続が課題</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>東京海上---大幅反発、通期修正純利益上方修正や自社株買い発表で（財経新聞 2026-11-20）</strong>: 国内の自然災害損失の減少と北米の引受・運用の好調で通期予想を上方修正。自社株買いも発表し株価は大幅反発。</li><li><strong>Tokio Marine Q2 2026 slides: profit guidance raised on strong results（Investing.com 2026-11-20）</strong>: 上方修正の一方、欧米市場の軟化、自動車保険の支払単価上昇、一部海外地域の減益をリスクとして指摘。</li><li><strong>Tokio Marine Raises Full Year Profit Forecast to 970 Billion Yen and Lifts Buyback to 280 Billion Yen（QNC 2026-11-22）</strong>: 日本と北米が牽引し還元を強化。IFRS利益目標と配当予想は据え置き、政策株はゼロ化を計画。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>INSW</h4>
+      <p>Q3は好調な運賃で記録的な利益となり、還元強化と船隊刷新も前進。ただし運賃は地政学要因への依存が大きく、10月の最高値から反落後は攻撃再燃で反発との報道もあり変動が激しい。緊張緩和、新造船の大量発注、買収に伴う希薄化と投資負担がリスク。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>2026年Q3は例外的に強いタンカー市況を背景に記録的な純利益を計上</li><li>大型の四半期配当を宣言し、自社株買い枠の拡大と期限延長を実施。高い配当性向の方針を継続</li><li>Bruton社買収でVLCC（新造船を含む）を取得することに合意。一部は用船契約が確保済み（決済完了の発表は未確認）</li><li>LR1新造船の引き渡し完了と追加発注、旧船の売却により船隊刷新が進展</li><li>手元流動性が厚く純負債比率が低いため、財務の柔軟性が高い</li><li>経営陣は低水準の原油在庫を背景に、ホルムズ海峡の全面再開後はタンカー需要が急増するとの見方を表明</li><li>11月下旬はホルムズ海峡での船舶攻撃増加により、下落していた運賃が反発したと報じられた</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>VLCC運賃は10月の最高値から11月中旬にかけて大幅に下落。湾岸産油国の輸出回復と空き船腹の増加が要因と報じられた</li><li>緊張緩和や海峡の正常化が進めば、地政学リスクプレミアムの剥落で運賃がさらに下がる可能性</li><li>Q3利益には期末の異例な運賃高、利益分配収入、船舶売却益が寄与しており、再現性は不透明。正式な業績ガイダンスもない</li><li>2026年上期の大量発注で原油タンカーの発注残が過去最高を超えたと報じられ、中期的な供給過剰が懸念される</li><li>Bruton買収は株式発行による希薄化に加え、借入と新造船の残り支払い負担を伴う</li><li>2026年春にはCAOらの持ち株売却（CEO分は事前設定の売却計画による）や一部調査会社の格下げが報じられた</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>International Seaways Reports Third Quarter 2026 Results</strong>: 記録的な四半期利益を発表。配当と自社株買いを強化し、Bruton社買収と船隊刷新を説明。</li><li><strong>Supertanker Rates Plunge More Than 60% From Record Highs</strong>: 11/16付。湾岸輸出回復と船腹増でVLCC運賃が急落。下げ過ぎとの見方もある。</li><li><strong>Tanker rates bounce amid heightened Hormuz hostilities</strong>: ホルムズでの船舶攻撃急増により運賃下落が反転（検索結果の要約に基づく。本文は未取得）。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>LNG</h4>
+      <p>通期見通しの上方修正、新規長期契約、能力拡張が支え。中東の供給混乱で需給は引き締まる一方、四半期利益の予想未達、上振れ要因の一過性、拡張投資の決定待ち、将来の供給過剰が懸念。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>2026年第3四半期決算(10月29日)で通期の調整後EBITDAと分配可能キャッシュフローの見通しを上方修正。上方修正は3四半期連続と報じられている</li><li>QatarEnergyと2054年までの長期供給契約を締結(一部数量は拡張投資の最終決定が条件)。Petrobrasとも22年の長期契約を結んだ</li><li>コーパスクリスティ第3段階が2026年8月に実質完工し、累計5,000カーゴ目を輸出。稼働の信頼性向上も増産に寄与</li><li>サビンパス拡張は連邦エネルギー規制委員会の環境影響評価が進み、融資の確約も取得。最終投資決定は年末ごろを目標とする</li><li>四半期配当を増配し、自社株買いと債務返済も継続。10月には子会社CCHがS&amp;PからA-へ格上げされた</li><li>ホルムズ海峡の混乱でカタール産の出荷が滞り、欧州の在庫も低めで、冬に向けて米国産LNGの需給は引き締まっていると報じられた(10月上旬時点)</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>第3四半期の1株利益は市場予想を下回ったと報じられた。カーゴの時期ずれや売上原価の増加が響いた</li><li>通期見通しの上振れは市況やカーゴ時期、最適化益などによる部分が大きく、一部は一過性との指摘がある。2026年の生産量見通しは据え置き</li><li>2027年の生産分はほぼ契約済みで未販売分が少なく、市況高の追加的な恩恵は限られる可能性がある</li><li>サビンパス拡張の融資や一部の長期契約は最終投資決定が条件で、拡張計画には許認可の取得も残る</li><li>中東以外の新規供給能力が2027年末にかけて立ち上がる見込みで、供給過剰は後ずれしただけとの見方がある</li><li>地政学情勢の変化(カタールの出荷再開など)による需給緩和、中国の輸入低迷、ホルムズ海峡の安全保障リスクが不確定要因</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>Cheniere raises 2026 guidance, increases dividend and reports Q3 2026 results</strong>: 通期見通し上方修正と増配を発表。カタール、ペトロブラスとの長期契約や拡張計画の進捗も説明した。</li><li><strong>Cheniere Misses on EPS but Raises Guidance for a Third Straight Quarter as Contracts Extend Visibility</strong>: 利益は予想未達だが見通しは上方修正。上振れの一過性や市況変動、地政学を懸念点に挙げた。</li><li><strong>LNG market tightens into winter as Europe pulls US cargoes, China reopens contract talks (Oil &amp; Gas Journal)</strong>: 冬を前に需給の余力は乏しい。中国需要の弱さや非中東の新規供給は緩和要因となる。</li></ul>
+    </div><div class="agent-card" style="border-left-color: #10b981;">
+      <h4>RCAT</h4>
+      <p>ドローン・無人艇の受注候補は多いが、直近決算は市場予想を大きく下回り通期目標も撤回。粗利率の急低下、在庫増、希薄化、大型買収の統合負担が重い。受注の売上化と採算改善を確認するまで慎重姿勢が妥当。</p>
+      <p><strong>ポジティブ:</strong></p><ul><li>子会社Apiumが米国防総省のSwarm Forge Crucible 4にAndurilのチームの一員として進出（実地実証は2027年1月開始予定）</li><li>Blue Opsが無人艇B-26で米政府から初の発注を獲得。HavocAIやSine Engineeringとの提携で自律化・通信技術を補強</li><li>Teal DronesとFlightWaveを統合してRed Cat Aerialを発足し、長時間滞空VTOL機TRICHONや海外向けHellcatを投入</li><li>オーストリアのSteyr Motorsへの公開買付けを提案。監査役会が条件付きで支持し、大株主B&amp;Cは応募を確約。欧州拠点と舶用エンジン技術の獲得を狙う</li><li>経営陣は受注パイプライン（無人艇、ウクライナ向け案件を含む航空機）の売上化を重点課題とし、人員削減などコスト構造の改善に着手</li><li>一部アナリストは目標株価を引き下げつつも買い評価を維持</li></ul>
+      <p><strong>ネガティブ:</strong></p><ul><li>2026年第3四半期の売上が市場予想を大幅に下回り、直前まで維持していた通期売上目標を撤回。代替ガイダンスも示していない</li><li>米国防総省Drone Dominance計画のGauntlet IIでFANGが最終選考に残れず、想定していた納入が実現しなかった</li><li>FlightWaveの廃棄損、保証費用、返品、過剰能力による固定費負担で粗利がほぼ消失し、年末の粗利率目標の達成は厳しい情勢</li><li>在庫の積み上がりと現金消費が続き、研究開発費を中心に費用が売上を大きく上回る</li><li>公募増資の繰り返しで株式の希薄化が進行。追加の資金調達枠への懸念も報じられている</li><li>Steyr Motors買収は成立条件（過半数の応募、複数国の承認）が残り、統合リスクと資金負担を伴う</li><li>解任された元最高収益責任者による訴訟や係争の和解関連費用、中国の軍民両用品輸出禁止対象への指定などの懸念</li><li>2025年には空売り調査会社が米陸軍契約の規模や生産体制に疑義を提起した経緯がある</li><li>防衛予算と調達時期の不透明さで将来売上の予見性が低い</li></ul>
+      <p><strong>注目記事:</strong></p><ul><li><strong>Red Cat Reports Q3 2026 Revenue Growth, Announced Public Purchase to Acquire Steyr Motors AG（会社発表）</strong>: 通期売上目標を撤回。Steyr買収提案、Swarm Forge次段階への進出、無人艇の米政府初受注を公表。</li><li><strong>Red Cat Pulls 2026 Revenue Target After Q3 Revenue Misses and Gross Margin Falls</strong>: 契約遅延と選考落ちで大幅未達。在庫増、現金減少、希薄化が懸念で、受注の売上化の立証が経営陣の課題。</li><li><strong>Red Cat Holdings Misses Big in Q3 2026 and Pulls Its Revenue Guidance（24/7 Wall St.）</strong>: 粗利がほぼ消失し費用が急増。会社指標がなくなり、受注・納入と採算改善が焦点に。</li></ul>
+    </div>
+    <hr>
+    <h2>再評価ラウンド結果（WebSearch後）</h2>
+    <p style="color: #888; font-size: 0.9rem; margin-bottom: 1rem;">WebSearchリサーチ結果を踏まえて各アナリストがスコアを再評価した結果です。</p>
+    <div class="agent-card" style="border-left-color: #f59e0b;">
+        <h4>ファンダメンタルズアナリスト</h4>
+        <ul><li>
+      <strong>INSW</strong>:
+      <span style="color:#60a5fa">6</span>
+      → <span style="color:#f59e0b">5</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。記録的利益は再現性が不透明。VLCC運賃の急落と反発の振れ、過去最高超の発注残、買収の希薄化と投資負担を重視</span>
+    </li><li>
+      <strong>3692.T</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。中間は大幅減益で経常進捗は3割弱。低採算案件と人件費増が重く、下期偏重の計画に対し成長期待の織り込みが大きい</span>
+    </li><li>
+      <strong>4008.T</strong>:
+      <span style="color:#60a5fa">7</span>
+      → <span style="color:#60a5fa">6</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。DOE4.5%以上は下値の支えだが、主力SAPの減益、7〜9月の利益急減、営業CFマイナスと借入増で回復確認が必要</span>
+    </li><li>
+      <strong>1211.HK</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。輸出で増益転換も予想未達。在庫・売掛急増と手元資金減で利益の質が悪化し、中国需要低迷とEU販売差止めも重荷</span>
+    </li><li>
+      <strong>3396.T</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。最大約166万件の漏えいおそれで対応費用と会員離れの懸念。上方修正は為替差益が主因で本業の顧客減も続く</span>
+    </li><li>
+      <strong>4493.T</strong>:
+      <span style="color:#ef4444">3</span>
+      → <span style="color:#ef4444">2</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。通期下方修正に自社の情報漏えいのおそれが重なり信用面の打撃を懸念。調査継続中でバリュートラップ警戒を強める</span>
+    </li><li>
+      <strong>RCAT</strong>:
+      <span style="color:#ef4444">2</span>
+      → <span style="color:#ef4444">1</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。通期売上目標の撤回、粗利のほぼ消失、在庫増と現金消費を確認。希薄化と買収負担もあり安全マージンがない</span>
+    </li></ul>
+      </div><div class="agent-card" style="border-left-color: #f59e0b;">
+        <h4>マクロエコノミスト</h4>
+        <ul><li>
+      <strong>INSW</strong>:
+      <span style="color:#60a5fa">6</span>
+      → <span style="color:#f59e0b">5</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。VLCC運賃は高値から急落し発注残も過去最高超と報道。反発報道はあるが50日線-4.8%。</span>
+    </li><li>
+      <strong>3692.T</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。安保需要は追い風だが中間大幅減益で下期依存が大きい。50日線-7.8%、出来高0.31倍。</span>
+    </li><li>
+      <strong>4008.T</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。中東混乱で主力の販売が減り中間減益、営業CFもマイナス。DOE導入でも50日線-8.7%。</span>
+    </li><li>
+      <strong>1211.HK</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。中国内需の弱さ、在庫急増、通商摩擦が重荷。RSI29でも200日線-32.8%で底打ち未確認。</span>
+    </li><li>
+      <strong>3396.T</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。不正アクセス公表で対応費用と会員離れの恐れ。11/27時点の株価データには未反映。</span>
+    </li><li>
+      <strong>4493.T</strong>:
+      <span style="color:#ef4444">3</span>
+      → <span style="color:#ef4444">2</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。情報漏えいのおそれと通期下方修正で需要の追い風が相殺。50日線-30.2%、出来高0.13倍。</span>
+    </li><li>
+      <strong>RCAT</strong>:
+      <span style="color:#ef4444">2</span>
+      → <span style="color:#ef4444">1</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">引下げ。通期売上目標撤回、粗利急減、希薄化が重なる。200日線-80.1%、RSI26でも反転未確認。</span>
+    </li></ul>
+      </div><div class="agent-card" style="border-left-color: #f59e0b;">
+        <h4>リスクマネージャー</h4>
+        <ul><li>
+      <strong>INSW</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">VLCC運賃が最高値から急落との報道と発注残過去最高、買収の希薄化で引き下げ。直近反発は地政学依存</span>
+    </li><li>
+      <strong>3692.T</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">中間大幅減益と通期経常の進捗3割弱が判明し引き下げ。下期偏重で期待剥落に脆弱</span>
+    </li><li>
+      <strong>6902.T</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">部材高の未転嫁分、中国不振、欧州赤字で下振れ懸念が強まり引き下げ。200日線も回復できず</span>
+    </li><li>
+      <strong>4008.T</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">7-9月の利益急減、営業CFマイナス、短期借入増が判明し引き下げ。DOE導入では補えない</span>
+    </li><li>
+      <strong>3396.T</strong>:
+      <span style="color:#ef4444">3</span>
+      → <span style="color:#ef4444">2</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">旧サービスの非暗号化カード情報も対象のおそれで引き下げ。11/28公表で11/27株価は未織り込み</span>
+    </li><li>
+      <strong>4493.T</strong>:
+      <span style="color:#ef4444">3</span>
+      → <span style="color:#ef4444">2</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">漏えい調査が継続中の上、通期下方修正が判明し引き下げ。信用低下と追加影響を警戒</span>
+    </li></ul>
+      </div><div class="agent-card" style="border-left-color: #f59e0b;">
+        <h4>テクニカルストラテジスト</h4>
+        <ul><li>
+      <strong>3396.T</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">11/28公表の漏えい懸念は11/27終値に未反映。52週安値820円まで約2%で窓開け下落に警戒、新規買い見送り</span>
+    </li></ul>
+      </div><div class="agent-card" style="border-left-color: #f59e0b;">
+        <h4>テンバガーハンター</h4>
+        <ul><li>
+      <strong>INSW</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#f59e0b">4</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">記録的利益は市況頼み。VLCC運賃の急落と過去最高の発注残で供給過剰懸念が強まり引き下げ。</span>
+    </li><li>
+      <strong>3692.T</strong>:
+      <span style="color:#60a5fa">7</span>
+      → <span style="color:#60a5fa">6</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">国産防御の需要は本物だが、中間大幅減益で通期進捗3割弱。低採算案件と下期偏重を踏まえ下げる。</span>
+    </li><li>
+      <strong>4008.T</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">機能材は伸びるが、主力の吸水性樹脂が数量減で中間減益、営業CFもマイナス。成長性を下方修正。</span>
+    </li><li>
+      <strong>1211.HK</strong>:
+      <span style="color:#f59e0b">4</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">輸出は伸びるがQ3予想未達、在庫急増と手元資金減、EU差し止めも。RSI29.3でも底打ち未確認。</span>
+    </li><li>
+      <strong>3396.T</strong>:
+      <span style="color:#ef4444">3</span>
+      → <span style="color:#ef4444">2</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">漏えいは調査継続で業績影響が未言及。旧サービスの個人情報も対象の恐れで顧客減に追い打ち。</span>
+    </li><li>
+      <strong>285A.T</strong>:
+      <span style="color:#60a5fa">6</span>
+      → <span style="color:#f59e0b">5</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">27年分完売でも見通し未達、NAND値下がり予測と信用買い残が重い。200日線比-44.9%で中立へ。</span>
+    </li><li>
+      <strong>4493.T</strong>:
+      <span style="color:#f59e0b">5</span>
+      → <span style="color:#ef4444">3</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">需要急増でも自社の漏えい懸念と通期下方修正で信用が傷ついた。50日線比-30.2%、続報待ち。</span>
+    </li><li>
+      <strong>RCAT</strong>:
+      <span style="color:#ef4444">3</span>
+      → <span style="color:#ef4444">2</span>
+      <br><span style="font-size:0.85rem;color:#aaa;">売上大幅未達と通期目標撤回、粗利ほぼ消失に希薄化。200日線比-80.1%で受注の売上化待ち。</span>
+    </li></ul>
+      </div>
+    <hr>
+    <h2>リスク警告</h2>
+    <ul><li><span style="color:#ef4444;font-weight:bold;">[高]</span> 来週はフアンCEOの議会証言・GTC、植田日銀会見、米11月雇用統計（12/4）が集中する。11/27の反発はエヌビディア材料のショートカバーに依存しており、対中輸出規制（MATCH Act）の強化や設備投資減速が示唆されれば半導体株が再急落するおそれがある（リスクマネージャー見立て30%）。XLKは50日線比-12.2%・200日線比-6.7%のまま出来高0.65倍で、トレンド転換は未確認。</li>
+<li><span style="color:#ef4444;font-weight:bold;">[高]</span> VIXは23.81へ低下したが、過去22営業日のうち12日が20超えで、11月は5日・20日にそれぞれ短期間で10ポイント超急騰した。高ボラティリティ体制は続いており、雇用統計の強弱いずれでもFRBの政策姿勢への不透明感からVIXが30を再突破するシナリオ（20%）と、反発後に二番底を試すリスクがある。</li>
+<li><span style="color:#f59e0b;font-weight:bold;">[中]</span> ドル円159円台は介入警戒水準にある。植田会見がタカ派寄りとなれば円が急伸し、日経平均（58,711円）が11月の3,643円安のように1日で4ケタ下落するおそれがある（25%）。輸出株と円建て資産の為替耐性を確認しておきたい。</li>
+<li><span style="color:#f59e0b;font-weight:bold;">[中]</span> 中東の緊張（イランの海上封鎖とリアル暴落、イエメン沖の船舶事案、ネタニヤフ政権の存続危機）による原油ショックのテールリスク（10〜15%）。インフレ再燃でFRBの政策余地が狭まる一方、停戦や事案の収束時にはLNG・タンカー株の地政学プレミアムが剥落する両面リスクがある。</li>
+<li><span style="color:#f59e0b;font-weight:bold;">[中]</span> アンソロピックの評価額1.5兆ドルでのIPOに象徴されるAI関連への資金集中。AI投資の回収に疑問が出れば、米国インデックス全体のバリュエーション調整につながる。日経平均の予想PERも18〜19倍と過去10年平均を上回り、割安感は乏しい。</li>
+<li><span style="color:#10b981;font-weight:bold;">[低]</span> 住友精化・エスフーズなどTOPIX除外対策の増配テーマは、増配発表時点で株価に織り込まれやすい。配当利回りの高さだけで判断せず、セグメント利益とFCFによる配当カバー率の確認が必要（バリュートラップのリスク）。</li></ul>
+    <hr>
+    <h2>アクションアイテム</h2>
+    <ul><li>フアン証言・植田会見・米雇用統計（12/4）を通過するまで、新規の買いは通常の半分以下に抑え、現金比率を厚めに保つ。1銘柄の比率はポートフォリオの3%以内とする</li>
+<li>シェニエール・エナジー（LNG）は300ドル前後の押し目で分割買い、288ドル（50日線）割れで損切り。東京海上HD（8766.T）は606円の上抜けか585円前後の押しで分割買い、558円割れで損切りを目安にする</li>
+<li>住友精化（4008.T）は200日線1,346円の回復を確認してから打診買いを検討する。それまでは監視にとどめる</li>
+<li>キオクシア（285A.T）・Red Cat（RCAT）・サイバーセキュリティクラウド（4493.T）は新規購入を見送る。キオクシア保有者は20日線9,216円付近の戻りで比率縮小を検討する</li>
+<li>フェリシモ（3396.T）は漏えいの続報が出るまで新規購入を避け、820円割れを監視ラインとする。住宅・不動産（タマホーム1419.T など）は引き続き回避する</li>
+<li>VIXが20を明確に割り込み、XLKが200日線（171.6ドル）を回復するまでは、今回の反発を半導体・AI関連の比率を上げる機会ではなく、利益確定と比率調整の機会として使う</li>
+<li>ヘッジを検討する場合は、VIX低下でコストが下がったインデックスのプットや、上昇トレンドにあるヘルスケア（XLV）への一部シフトを優先する</li></ul>
+    <hr>
+    <h2>週間注目イベント</h2>
+    <table>
+      <tr>
+        <td>日付</td>
+        <td>イベント</td>
+        <td>インパクト</td>
+      </tr>
+      <tr>
+      <td>2026-11-30</td>
+      <td>米サイバーマンデー（年末商戦の売上動向、一般消費財セクターの材料）</td>
+      <td style="color:#10b981;font-weight:bold;">低</td>
+    </tr>
+<tr>
+      <td>2026-12-01</td>
+      <td>米11月ISM製造業景況指数</td>
+      <td style="color:#f59e0b;font-weight:bold;">中</td>
+    </tr>
+<tr>
+      <td>2026-12-03</td>
+      <td>米11月ISM非製造業景況指数</td>
+      <td style="color:#f59e0b;font-weight:bold;">中</td>
+    </tr>
+<tr>
+      <td>2026-12-04</td>
+      <td>米11月雇用統計（非農業部門雇用者数・失業率・平均時給）</td>
+      <td style="color:#ef4444;font-weight:bold;">高</td>
+    </tr>
+    </table>
+    <hr>
+    <h2>インデックス投資家へのアドバイス</h2>
+    <div class="agent-card">
+      <p>米国インデックス中心の投資家は、11/27の大幅高を「リスクが消えた」サインと受け取らないことが大切です。上昇を主導したテクノロジー（XLK）は200日線を6.7%下回ったままで出来高も薄く、VIXも23.81と20を上回っています。来週はフアンCEOの議会証言、植田日銀会見、米雇用統計（12/4）が重なり、日程が報じられている大型イベントの結果次第では再び大きく振れる可能性があります。
+積立は淡々と継続し、タイミングを計った一括購入はイベント通過後に分けて行うのが妥当です。S&amp;P500はAI関連大型株への集中度が高いため、リスクマネージャーの最悪シナリオ（半導体急落と円急伸の同時発生）ではインデックス中心でも-8〜-12%の評価損があり得ます。
+ドル円159円台は介入警戒水準で、円高に振れると円建ての評価額が目減りします。為替変動への耐性を確認し、必要なら現金や円建て資産の比率を見直してください。ヘッジを考えるなら、VIX低下で割安になったインデックスのプットや、上昇トレンドにあるヘルスケアへの一部シフトが選択肢です。VIXが20を明確に割り込み、XLKが200日線を回復すれば、リスクオン回帰の確度が高まります。</p>
+    </div>
+  </div>
+</body>
+</html>

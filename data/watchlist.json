@@ -1154,8 +1154,13 @@
   "8766.T": {
     "ticker": "8766.T",
     "name": "Tokio Marine Holdings, Inc.",
-    "addedDate": "2026-11-28",
-    "lastVerdictDate": "2026-11-28",
-    "history": []
+    "history": [
+      {
+        "addedDate": "2026-11-28",
+        "lastVerdictDate": "2026-11-28",
+        "removedReason": "downgraded",
+        "removedDate": "2026-11-29"
+      }
+    ]
   }
 }
