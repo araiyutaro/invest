@@ -1162,5 +1162,12 @@
         "removedDate": "2026-11-29"
       }
     ]
+  },
+  "6013.T": {
+    "ticker": "6013.T",
+    "name": "Takuma Co., Ltd.",
+    "addedDate": "2026-11-30",
+    "lastVerdictDate": "2026-11-30",
+    "history": []
   }
 }
