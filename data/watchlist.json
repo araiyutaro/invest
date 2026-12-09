@@ -1169,5 +1169,12 @@
     "addedDate": "2026-11-30",
     "lastVerdictDate": "2026-12-01",
     "history": []
+  },
+  "FEIM": {
+    "ticker": "FEIM",
+    "name": "Frequency Electronics, Inc.",
+    "addedDate": "2026-12-10",
+    "lastVerdictDate": "2026-12-10",
+    "history": []
   }
 }
