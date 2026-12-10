@@ -1173,8 +1173,13 @@
   "FEIM": {
     "ticker": "FEIM",
     "name": "Frequency Electronics, Inc.",
-    "addedDate": "2026-12-10",
-    "lastVerdictDate": "2026-12-10",
-    "history": []
+    "history": [
+      {
+        "addedDate": "2026-12-10",
+        "lastVerdictDate": "2026-12-10",
+        "removedReason": "downgraded",
+        "removedDate": "2026-12-11"
+      }
+    ]
   }
 }
